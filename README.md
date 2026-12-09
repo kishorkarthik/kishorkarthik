@@ -15,7 +15,7 @@
 
 - Setting Up My Machine - December 2026 - [Click Here](https://kishorkarthik.github.io/posts/setting-up-my-machine.md)
 - A Plain English Guide To LLMs - November 2026 - [Click Here](https://kishorkarthik.github.io/posts/a-plain-english-guide-to-llms)
-- What's The Next Thing That Can Go Wrong? - October 2026 - [Click Here](https://kishorkarthik.github.io/posts/whats-the-next-thing-that-could-go-wrong)
+- What's The Next Thing That Can Go Wrong? - October 2026 - [Click Here](https://kishorkarthik.github.io/posts/whats-the-next-thing-that-can-go-wrong)
 - What Future Are We Planning For? - July 2026 - [Click Here](https://kishorkarthik.github.io/posts/what-future-are-we-planning-for)
 - Who Are We Becoming Better For? - June 2026 - [Click Here](https://kishorkarthik.github.io/posts/who-are-we-becoming-better-for)
 
